@@ -179,7 +179,6 @@ h1{font-size:27px;line-height:1.1;margin:0 0 6px;font-weight:650;letter-spacing:
   document.getElementById('save').addEventListener('click',function(){
     var v=['BEGIN:VCARD','VERSION:3.0','N:Messoudi;Mouhcine;;;','FN:Mouhcine Messoudi','TITLE:Software Engineer',
       'TEL;TYPE=CELL:+212711404114','EMAIL:mrmessoudimouhcine@gmail.com',
-      'URL:https://www.linkedin.com/in/messoudi-mouhcine','URL:https://github.com/Mrmohsine','URL:https://instagram.com/mohs_i_ne',
       'END:VCARD'].join('\r\n');
     var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([v],{type:'text/vcard'}));
     a.download='Mouhcine-Messoudi.vcf';document.body.appendChild(a);a.click();a.remove();
